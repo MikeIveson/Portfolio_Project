@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Michael Iveson | Portfolio</title>
+  <meta
+    name="description"
+    content="Professional portfolio of Michael Iveson, an aspiring IT professional focused on technical learning, hands-on projects, and problem solving."
+  >
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a href="index.html" class="site-name">Michael Iveson</a>
+
+      <ul class="nav-list">
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="education.html">Education</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="home-title">
+      <div class="hero-text-group">
+        <header class="hero-header">
+          <p class="eyebrow">Portfolio</p>
+          <h1 id="home-title" class="typing-title">Michael Iveson</h1>
+          <p class="hero-role typing-subtitle">Aspiring IT Professional</p>
+          <p id="greeting-message" class="greeting"></p>
+        </header>
+
+        <div class="hero-copy">
+          <p class="hero-summary">
+            Former business owner with 20 years of hands-on problem solving,
+            project coordination, and technical work experience, now focused on
+            building a career in information technology.
+          </p>
+
+          <div class="hero-actions">
+            <a href="projects.html" class="button button-primary">View Projects</a>
+            <a href="contact.html" class="button button-secondary">Contact Me</a>
+          </div>
+        </div>
+      </div>
+
+      <figure class="hero-photo">
+        <img
+          src="images/profile.jpg"
+          alt="Professional portrait of Michael Iveson"
+        >
+      </figure>
+    </section>
+
+    <section class="summary" aria-labelledby="summary-title">
+      <header class="section-heading">
+        <p class="section-label">Professional Summary</p>
+        <h2 id="summary-title">Technical Curiosity Backed by Real-World Experience</h2>
+      </header>
+
+      <p>
+        My background in business ownership developed strong skills in
+        troubleshooting, client communication, project management, and
+        delivering practical solutions under real-world conditions. I am now
+        applying that same mindset to the technology field through continued
+        learning and hands-on technical projects.
+      </p>
+    </section>
+
+    <section class="featured-projects" aria-labelledby="projects-title">
+      <header class="section-heading">
+        <p class="section-label">Featured Work</p>
+        <h2 id="projects-title">Selected Projects</h2>
+      </header>
+
+      <div class="project-grid">
+        <article class="project-card">
+          <img
+            src="images/RetroSnake.png"
+            alt="Screenshot of Android mobile app project"
+          >
+          <div class="project-content">
+            <h3>Android Mobile App</h3>
+            <p>
+              Designed, developed, tested, and prepared an Android application
+              for release, demonstrating mobile development and deployment
+              skills.
+            </p>
+            <a href="projects.html" class="text-link">View Project</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <img
+            src="images/RoboticHand6.png"
+            alt="InMoov robotic hand and forearm project"
+          >
+          <div class="project-content">
+            <h3>InMoov Robotic Hand</h3>
+            <p>
+              Assembled and configured a robotic hand and forearm system using
+              servo-driven movement and component integration.
+            </p>
+            <a href="projects.html" class="text-link">View Project</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <img
+            src="images/turbine.jpg"
+            alt="Wind turbine engineering project"
+          >
+          <div class="project-content">
+            <h3>Wind Turbine Project</h3>
+            <p>
+              Built a small-scale wind turbine to explore renewable energy,
+              mechanical design, and electrical generation principles.
+            </p>
+            <a href="projects.html" class="text-link">View Project</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="career-goals" aria-labelledby="goals-title">
+      <header class="section-heading">
+        <p class="section-label">Career Direction</p>
+        <h2 id="goals-title">Long-Term Focus</h2>
+      </header>
+
+      <p>
+        My goal is to build a career in information technology where I can
+        contribute through troubleshooting, technical support, systems
+        thinking, and continuous learning while continuing to grow through
+        practical, hands-on experience.
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> Michael Iveson. All rights reserved.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
